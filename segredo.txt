@@ -1,0 +1,1 @@
+segredo: este arquivo fica FORA da pasta www e nunca deve ser entregue.

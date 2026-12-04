@@ -1,0 +1,6 @@
+
+db.url=jdbc:mysql://localhost:3306/jwebserver?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=America/Fortaleza
+db.user=root
+db.password=SUA_SENHA_AQUI
+server.port=8080
+server.root=www
